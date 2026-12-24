@@ -5,11 +5,13 @@
 [![Agent Skill](https://img.shields.io/badge/Agent_Skill-compatible-1f2328)](https://agentskills.io)
 [![MIT](https://img.shields.io/badge/license-MIT-1f2328)](LICENSE)
 
-<img alt="The first page of a plan: why, what changes, the main path, what the owner decides, the main risk and how it is proved. The line under the title says that one decision waits for the owner" src=".github/assets/page-brief.webp">
+[![The first page of a plan: why, what changes, the main path, what the owner decides, the main risk and how it is proved. The line under the title says that one decision waits for the owner](.github/assets/page-brief.webp)](https://ivanzotov.github.io/sd-example/)
+
+<p align="center"><b><a href="https://ivanzotov.github.io/sd-example/">Open this document</a></b> · <b><a href="https://github.com/ivanzotov/sd-example/tree/main/openspec/changes/add-gift-cards">See its change</a></b></p>
 
 A plan in four text files is hard to judge. You approve it, the agent builds it, and only then you see what it decided on its way. `sd` runs between the two steps: after the plan is written and before it is applied. It works on a change of [OpenSpec](https://github.com/Fission-AI/OpenSpec).
 
-The pictures show a made-up book shop that wants to take gift cards.
+The document was made for a planned change in a made-up book shop: a gift card pays for an order. Nothing of the change is built.
 
 ## Install
 
@@ -34,12 +36,12 @@ Every page answers one question.
 
 <table>
 <tr>
-<td width="50%" valign="top"><b>What will be different?</b><br><img alt="Two columns: the steps of a payment today, and after the change with one new step and two changed ones" src=".github/assets/page-steps.webp"></td>
-<td width="50%" valign="top"><b>What is still mine to decide?</b><br><img alt="A fork: three options with what each one costs, the pick of the agent and its reason" src=".github/assets/page-which.webp"></td>
+<td width="50%" valign="top"><b>What will be different?</b><br><a href="https://ivanzotov.github.io/sd-example/#s-steps"><img alt="Two columns: the steps of a payment today, and after the change with one new step and two changed ones" src=".github/assets/page-steps.webp"></a></td>
+<td width="50%" valign="top"><b>What is still mine to decide?</b><br><a href="https://ivanzotov.github.io/sd-example/#s-which"><img alt="A fork: three options with what each one costs, the pick of the agent and its reason" src=".github/assets/page-which.webp"></a></td>
 </tr>
 <tr>
-<td valign="top"><b>What will the user see?</b><br><img alt="The order card of today beside a sketch of the planned one, marked as a sketch that is not built" src=".github/assets/page-look.webp"></td>
-<td valign="top"><b>What can go wrong?</b><br><img alt="Two lists: what keeps working on a failure, and where somebody has to step in" src=".github/assets/page-risks.webp"></td>
+<td valign="top"><b>What will the user see?</b><br><a href="https://ivanzotov.github.io/sd-example/#s-look"><img alt="The order card of today beside a sketch of the planned one, marked as a sketch that is not built" src=".github/assets/page-look.webp"></a></td>
+<td valign="top"><b>What can go wrong?</b><br><a href="https://ivanzotov.github.io/sd-example/#s-risks"><img alt="Two lists: what keeps working on a failure, and where somebody has to step in" src=".github/assets/page-risks.webp"></a></td>
 </tr>
 </table>
 
@@ -61,8 +63,8 @@ One command makes two versions in one file. A switch at the top leads from one t
 
 <table>
 <tr>
-<td width="50%" valign="top"><b>Short</b>: 11 pages in the example<br><br><img alt="All pages of the short version" src=".github/assets/short.webp"></td>
-<td width="50%" valign="top"><b>Full</b>: 27 pages in the example<br><br><img alt="All pages of the full version" src=".github/assets/full.webp"></td>
+<td width="50%" valign="top"><b>Short</b>: 11 pages in the example<br><br><a href="https://ivanzotov.github.io/sd-example/#s-p1"><img alt="All pages of the short version" src=".github/assets/short.webp"></a></td>
+<td width="50%" valign="top"><b>Full</b>: 27 pages in the example<br><br><a href="https://ivanzotov.github.io/sd-example/#p1"><img alt="All pages of the full version" src=".github/assets/full.webp"></a></td>
 </tr>
 <tr>
 <td valign="top"><b>For</b> the decisions</td>

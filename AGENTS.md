@@ -45,4 +45,6 @@ node scripts/pdf/sd.mjs sample /tmp/sd-pdf/pdf
 
 Without a work folder `test_sd.mjs` runs only the tests of `change.mjs`. The tests of names need the `openspec` command.
 
+The README shows a finished document about the planned change of [sd-example](https://github.com/ivanzotov/sd-example). Its pages are in `.github/example`. `sh .github/scripts/example.sh <new folder>` makes the document and the pictures of the README again. The document is published from the branch `gh-pages` of sd-example, as `index.html`.
+
 After a change in `.github/sample/shop`, record the two pictures of the sample again (`sh .github/scripts/screens.sh`): a record belongs to a commit, and the commit of the sample has changed.
