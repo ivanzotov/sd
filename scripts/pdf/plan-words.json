@@ -1,0 +1,144 @@
+{
+  "en": {
+    "states": {
+      "now": [
+        "Today",
+        "The code works this way today."
+      ],
+      "planned": [
+        "Planned",
+        "Not built yet. The change plans it."
+      ],
+      "undecided": [
+        "Not decided",
+        "Nobody has decided this yet."
+      ],
+      "changes": [
+        "Will change",
+        ""
+      ],
+      "goes": [
+        "Goes away",
+        ""
+      ],
+      "pick": [
+        "The agent's pick",
+        ""
+      ],
+      "chosen": [
+        "Chosen by the owner",
+        ""
+      ],
+      "new": [
+        "New",
+        ""
+      ],
+      "ready": [
+        "Ready to build",
+        ""
+      ]
+    },
+    "change": "from the change",
+    "agent": "assumed by the agent",
+    "sketch": "Sketch, not built",
+    "lookPlanned": "Planned",
+    "costs": "Costs",
+    "forkWhy": "Why the plan takes this option",
+    "forkOpen": "Open. Say which option to take, or agree with the pick of the agent.",
+    "forkDecided": "Decided. The owner has agreed with this option.",
+    "titleBrief": "The plan at a glance",
+    "titleScope": "What the change covers",
+    "titleOrder": "The order of the work",
+    "titleTouch": "Files the change touches",
+    "briefWhy": "Why",
+    "briefChanges": "What changes",
+    "briefFlow": "The main path",
+    "briefDecide": "What the owner decides",
+    "briefRisk": "The main risk",
+    "briefDone": "How it is proved",
+    "briefReady": "Every fork is decided. The plan can be built.",
+    "briefOpenOne": "1 decision waits for the owner:",
+    "briefOpen": "{n} decisions wait for the owner, the first one:",
+    "nowTitle": "Today",
+    "thenTitle": "After the change",
+    "scopeIn": "In this change",
+    "scopeOut": "Not in this change",
+    "orderGroup": "Tasks {n}",
+    "orderChecked": "How each step is checked",
+    "orderUnchecked": "What nobody checks",
+    "coverFull": "The plan of a change, shown before any code is written. Reading time: about {minutes} minutes.",
+    "coverShort": "The plan of a change in short: what the owner has to decide. Reading time: about {minutes} minutes.",
+    "touchEach": "What happens to each file"
+  },
+  "ru": {
+    "states": {
+      "now": [
+        "Сегодня",
+        "Так код работает сегодня."
+      ],
+      "planned": [
+        "Будет",
+        "Ещё не построено. Это планирует изменение."
+      ],
+      "undecided": [
+        "Не решено",
+        "Этого ещё никто не решил."
+      ],
+      "changes": [
+        "Изменится",
+        ""
+      ],
+      "goes": [
+        "Уйдёт",
+        ""
+      ],
+      "pick": [
+        "Выбор агента",
+        ""
+      ],
+      "chosen": [
+        "Выбрал владелец",
+        ""
+      ],
+      "new": [
+        "Новый",
+        ""
+      ],
+      "ready": [
+        "Можно строить",
+        ""
+      ]
+    },
+    "change": "из плана изменения",
+    "agent": "предположение агента",
+    "sketch": "Набросок, не построено",
+    "lookPlanned": "Будет",
+    "costs": "Цена",
+    "forkWhy": "Почему план берёт этот вариант",
+    "forkOpen": "Открыто. Назовите вариант или согласитесь с выбором агента.",
+    "forkDecided": "Решено. Владелец согласился с этим вариантом.",
+    "titleBrief": "Коротко о плане",
+    "titleScope": "Что входит в изменение",
+    "titleOrder": "Порядок работы",
+    "titleTouch": "Файлы, которые затронет изменение",
+    "briefWhy": "Зачем",
+    "briefChanges": "Что меняется",
+    "briefFlow": "Основной путь",
+    "briefDecide": "Что решает владелец",
+    "briefRisk": "Главный риск",
+    "briefDone": "Чем это доказано",
+    "briefReady": "Все развилки решены. План можно строить.",
+    "briefOpenOne": "1 решение ждёт владельца:",
+    "briefOpen": "Решений ждут владельца: {n}. Первое:",
+    "nowTitle": "Сегодня",
+    "thenTitle": "После изменения",
+    "scopeIn": "Входит в изменение",
+    "scopeOut": "Не входит в изменение",
+    "orderGroup": "Задачи {n}",
+    "orderChecked": "Чем проверяется каждый шаг",
+    "orderUnchecked": "Что никто не проверяет",
+    "coverFull": "План изменения до того, как написан код. Время чтения: около {minutes} минут.",
+    "coverShort": "План изменения коротко: что решает владелец. Время чтения: около {minutes} минут.",
+    "touchEach": "Что происходит с каждым файлом"
+  }
+}

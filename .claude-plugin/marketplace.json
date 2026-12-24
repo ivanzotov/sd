@@ -1,0 +1,15 @@
+{
+  "name": "sd",
+  "description": "System design with your agent: a planned change as an interactive HTML document or a PDF, before the code.",
+  "owner": {
+    "name": "Ivan Zotov",
+    "url": "https://github.com/ivanzotov"
+  },
+  "plugins": [
+    {
+      "name": "sd",
+      "source": "./",
+      "description": "Shows a planned change as an interactive document before any code is written: how the system works today, how it will work, and the decisions that are still yours."
+    }
+  ]
+}

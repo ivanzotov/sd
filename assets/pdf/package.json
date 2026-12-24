@@ -1,0 +1,12 @@
+{
+  "name": "sd-pdf",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.0",
+    "@fontsource-variable/jetbrains-mono": "^5.2.0",
+    "@phosphor-icons/core": "^2.1.1",
+    "prismjs": "^1.30.0",
+    "simple-icons": "^15.0.0"
+  }
+}

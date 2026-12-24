@@ -1,0 +1,61 @@
+{
+  "title": "Book shop: a gift card pays for an order",
+  "footer": "Book shop, change add-gift-cards",
+  "author": "The sd example",
+  "language": "en",
+  "formats": [
+    "html"
+  ],
+  "versions": [
+    "full",
+    "short"
+  ],
+  "repo": "../shop",
+  "change": "add-gift-cards",
+  "scope": [
+    "src",
+    "db",
+    "web"
+  ],
+  "colors": {
+    "brand": "#2456c9",
+    "from": "the colour of the button in web/shop.css"
+  },
+  "logos": {
+    "Stripe": "stripe",
+    "PostgreSQL": "postgresql"
+  },
+  "parts": {
+    "Payments": {
+      "icon": "credit-card",
+      "tone": "a"
+    },
+    "Stock": {
+      "icon": "books",
+      "tone": "b"
+    },
+    "Website": {
+      "icon": "browser",
+      "tone": "c"
+    },
+    "Letters": {
+      "icon": "envelope-simple",
+      "tone": "d"
+    }
+  },
+  "example": {},
+  "terms": {},
+  "icons": {
+    "books": "a book, the thing the shop sells"
+  },
+  "facts": {},
+  "numbers": {},
+  "notInCode": {},
+  "decisions": {
+    "A hash is kept, and not the code": "The code of a gift card is stored as a hash, the way a password is"
+  },
+  "notInIndex": [],
+  "style": {
+    "Behaviour during failures": "the row about the server that stops is about the server and not about a payment, so it has the sign of a switch"
+  }
+}

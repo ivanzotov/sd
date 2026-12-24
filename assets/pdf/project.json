@@ -1,0 +1,26 @@
+{
+  "title": "Book shop: paying with a gift card",
+  "footer": "Sample book shop",
+  "author": "Sample team",
+  "language": "en",
+  "formats": ["html"],
+  "versions": ["full", "short"],
+  "repo": "../shop",
+  "change": "add-gift-cards",
+  "scope": ["src", "db", "web"],
+  "colors": {"brand": "#2456c9", "from": "a placeholder of the sample"},
+  "logos": {"Stripe": "stripe", "PostgreSQL": "postgresql"},
+  "parts": {
+    "Payments": {"icon": "credit-card", "tone": "a"},
+    "Stock": {"icon": "books", "tone": "b"},
+    "Website": {"icon": "browser", "tone": "c"},
+    "Letters": {"icon": "envelope-simple", "tone": "d"}
+  },
+  "example": {},
+  "terms": {},
+  "icons": {"books": "a book, the thing the shop sells"},
+  "facts": {},
+  "numbers": {},
+  "notInCode": {},
+  "notInIndex": []
+}

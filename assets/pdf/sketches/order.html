@@ -1,0 +1,23 @@
+<!doctype html>
+<!-- SAMPLE: a sketch of the order card after the change. It is drawn by hand, nothing of it is built.
+     Record it with: sd.mjs screen order-plan sketches/order.html --sketch --select .order -->
+<html lang="en">
+<meta charset="utf-8">
+<title>Order card, planned</title>
+<style>
+  body { margin: 0; padding: 40px; background: #f5f6fa; color: #24262d; font: 16px/24px system-ui, sans-serif }
+  button { padding: 10px 20px; border: 0; border-radius: 8px; background: #2456c9; color: #fff; font: inherit; font-weight: 600 }
+  .order { width: 440px; box-sizing: border-box; padding: 24px; border: 1px solid #dcdfe6; border-radius: 12px; background: #fff }
+  .order header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px }
+  .order h1 { margin: 0; font-size: 22px; line-height: 28px }
+  .order dl { margin: 0 0 24px }
+  .order dt { color: #646a78; font-size: 14px }
+  .order dd { margin: 0 0 12px; font-size: 18px; font-weight: 600 }
+  .paid { padding: 4px 12px; border-radius: 99px; background: #e1f3e8; color: #17653a; font-size: 14px; font-weight: 600 }
+</style>
+<section class="order">
+  <header><h1>Order 1042</h1><span class="paid">Paid</span></header>
+  <dl><dt>Book</dt><dd>The Long Road</dd><dt>Gift card</dt><dd>5.00</dd></dl>
+  <button>Continue shopping</button>
+</section>
+</html>

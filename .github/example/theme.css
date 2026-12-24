@@ -1,0 +1,9 @@
+/* The fonts of the example and its corners. The colours are worked out from colors in project.json. */
+@import url('./node_modules/@fontsource-variable/inter/index.css');
+@import url('./node_modules/@fontsource-variable/jetbrains-mono/index.css');
+
+:root {
+  --font: 'Inter Variable', sans-serif;
+  --mono: 'JetBrains Mono Variable', monospace;
+  --radius: 10px;
+}
