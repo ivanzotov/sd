@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1
+
+- The skill works in Codex as well: `$sd` there. The README says how to install it.
+- Chrome does not start inside the sandbox of an agent. A command that needs it now says so and asks to be run outside the sandbox.
+- The engine of the document is the one of kt 0.15.1.
+
 ## 0.1.0
 
 - `/sd <change>` shows a change of OpenSpec as one HTML file before any code is written: how the system works today, how it will work, the decisions, the risks and the order of the work. A short version and a full one, a PDF on request.

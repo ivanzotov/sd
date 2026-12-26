@@ -2,7 +2,7 @@
 name: sd
 description: Builds a system design document for a planned change, after the plan is written and before any code. One interactive HTML file (or on request a PDF) shows how the system works today, how it will work, which decisions the plan makes and which are still open, checked against the code and against the plan and drawn in the project's own style. The owner decides the open points, the plan is updated, and the document says when it is ready to be built. Use when someone asks for a system design, SD, a design document or a walkthrough of an OpenSpec change before it is applied, or wants to see and decide what an agent is going to build.
 license: MIT
-compatibility: Written for Claude Code. Needs Chrome, Node.js, uv and the openspec command.
+compatibility: Works in Claude Code and Codex. Needs Chrome, Node.js, uv and the openspec command. Chrome does not start inside the sandbox of an agent, so the commands that open it run outside the sandbox.
 ---
 
 # System design

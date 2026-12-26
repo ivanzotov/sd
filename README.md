@@ -22,11 +22,19 @@ In Claude Code:
 /plugin install sd@sd
 ```
 
+In Codex:
+
+```bash
+git clone https://github.com/ivanzotov/sd.git ~/.agents/skills/sd
+```
+
 Then, inside your project, when a change is proposed:
 
 ```
 /sd add-gift-cards
 ```
+
+In Codex the command starts with a dollar sign: `$sd add-gift-cards`.
 
 Or just ask: "show me what you are going to build". [Other ways to install](#other-ways-to-install)
 
@@ -141,7 +149,9 @@ With git:
 git clone https://github.com/ivanzotov/sd.git ~/.claude/skills/sd
 ```
 
-The skill is written for Claude Code and has not been tried in other agents.
+The skill works in Claude Code and Codex. It has not been tried in other agents.
+
+Chrome does not start inside the sandbox of an agent. When a command of the skill says so, the agent asks to run it outside the sandbox. Allow it, or the document cannot be built.
 
 ## What's inside
 
