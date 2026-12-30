@@ -1,7 +1,7 @@
 {
   "name": "sd",
   "description": "Shows a planned change as an interactive document before any code is written: how the system works today, how it will work, and the decisions that are still yours.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": {
     "name": "Ivan Zotov",
     "url": "https://github.com/ivanzotov"

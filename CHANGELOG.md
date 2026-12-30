@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2
+
+- A document of 100 pages and more passes the check of its contents.
+- The tree of the files shows only the end of a long path at the top of its second column. Before, a deep folder ran over itself there. The check of the layout now finds a name that is too long.
+- The engine of the document is the one of kt 0.15.2.
+
 ## 0.1.1
 
 - The skill works in Codex as well: `$sd` there. The README says how to install it.

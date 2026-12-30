@@ -1,7 +1,7 @@
 {
   "from": "https://github.com/ivanzotov/kt",
-  "version": "0.15.1",
-  "commit": "bcf0c8ab79b33c05a1a43be60ebcdead66556198",
+  "version": "0.15.2",
+  "commit": "a4da42b868613cc39a73f0f94fb93eaea6c903e8",
   "own": ["scripts/pdf/kt.mjs", "scripts/pdf/profile.mjs", "scripts/pdf/complete.mjs"],
   "files": [
     "references/design.md",
